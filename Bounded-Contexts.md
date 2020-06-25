@@ -1,6 +1,5 @@
-1. Order Taking
-2. Specs
-3. Field Administration
-4. Billing
-5. Shipping
-6. Product Development
+1. Sales
+2. Design
+3. Field Admin
+4. Jugnoo
+
